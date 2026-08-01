@@ -1,0 +1,10 @@
+{
+  "name": "DAS — Witnessed",
+  "short_name": "DAS",
+  "description": "Authentication witnessed at the moment of signing.",
+  "start_url": "/app/scan",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait"
+}
